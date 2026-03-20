@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import ArrowAnimation from '@/components/ArrowAnimation';
 import Button from '@/components/Button';
 import { GENERAL_INFO, SOCIAL_LINKS } from '@/lib/data';
@@ -106,9 +107,12 @@ const Banner = () => {
                 <div className="flex flex-col justify-center items-center md:items-end relative md:absolute md:right-[4%] md:top-[10%] md:bottom-[10%] slide-up-and-fade z-0 w-[260px] md:w-full md:max-w-[320px] lg:max-w-[400px] mt-16 md:mt-0">
                     <div className="w-full aspect-[4/5] relative group">
                         <div className="absolute inset-0 bg-primary/20 rounded-[40px] blur-3xl opacity-50 group-hover:opacity-80 transition-opacity duration-700"></div>
-                        <img 
+                        <Image 
                             src="/arman.png" 
                             alt="Arman Singh" 
+                            width={400}
+                            height={500}
+                            priority
                             className="w-full h-full object-cover rounded-[40px] shadow-[0_0_40px_rgba(255,100,0,0.2)] ring-4 ring-primary/20 grayscale-[20%] group-hover:grayscale-0 transition-all duration-500 scale-95 group-hover:scale-100 object-top" 
                         />
                     </div>

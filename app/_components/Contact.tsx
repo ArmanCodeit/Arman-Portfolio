@@ -54,11 +54,11 @@ const Contact = () => {
                 <div className="border-t border-border pt-20">
                     <h2 className="text-4xl md:text-6xl font-thin mb-10 contact-slide-up">
                         Facing any problems or have a project in mind? <br />
-                        <span className="font-semibold text-primary">Let's Talk.</span>
+                        <span className="font-semibold text-primary">Let&apos;s Talk.</span>
                     </h2>
 
                     <p className="text-xl text-muted-foreground mb-12 contact-slide-up max-w-[600px]">
-                        I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions. Feel free to reach out to me!
+                        I&apos;m always open to discussing new projects, creative ideas or opportunities to be part of your visions. Feel free to reach out to me!
                     </p>
 
                     <div className="grid md:grid-cols-2 gap-16 contact-slide-up">
